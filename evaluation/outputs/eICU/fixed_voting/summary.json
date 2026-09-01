@@ -1,0 +1,40 @@
+{
+  "duplicate_patientunitstayid_count": 0,
+  "max_mortality_probability": 0.785,
+  "mean_counterevidence_ids": 2.6571,
+  "mean_mortality_probability": 0.4158,
+  "mean_runtime_seconds": 51.5044,
+  "mean_supporting_evidence_ids": 6.5582,
+  "mean_uncertainties": 2.7511,
+  "median_mortality_probability": 0.4167,
+  "median_runtime_seconds": 50.479,
+  "min_mortality_probability": 0.1,
+  "prediction_metrics": {
+    "accuracy": 0.6976,
+    "fn": 58,
+    "fp": 428,
+    "labelled_rows": 1607,
+    "mean_predicted_probability": 0.4158,
+    "median_predicted_probability": 0.4167,
+    "mortality_prevalence": 0.0877,
+    "npv": 0.9471,
+    "ppv": 0.1624,
+    "sensitivity": 0.5887,
+    "specificity": 0.708,
+    "tn": 1038,
+    "tp": 83
+  },
+  "row_count": 1607,
+  "rows_with_audit_warnings": 834,
+  "rows_with_errors": 0,
+  "rows_with_explanation_evidence_validation_failed": 0,
+  "rows_with_unsupported_explanation_claims": 19,
+  "specialist_mean_evidence_counts": {
+    "admission_demographics": 7.3983,
+    "history_diagnoses": 4.4543,
+    "laboratory": 14.4132,
+    "medications_treatments": 3.0946
+  },
+  "total_runtime_hours": 22.991,
+  "unique_patientunitstayid_count": 1607
+}

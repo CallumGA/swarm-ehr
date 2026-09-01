@@ -1,0 +1,13 @@
+architecture,architecture_label,cell,count,threshold
+adaptive_initial,Adaptive initial,tn,1133,0.5
+adaptive_initial,Adaptive initial,fp,333,0.5
+adaptive_initial,Adaptive initial,fn,63,0.5
+adaptive_initial,Adaptive initial,tp,78,0.5
+adaptive_final,Adaptive final,tn,739,0.5
+adaptive_final,Adaptive final,fp,727,0.5
+adaptive_final,Adaptive final,fn,25,0.5
+adaptive_final,Adaptive final,tp,116,0.5
+fixed_voting,Fixed voting,tn,1106,0.5
+fixed_voting,Fixed voting,fp,360,0.5
+fixed_voting,Fixed voting,fn,60,0.5
+fixed_voting,Fixed voting,tp,81,0.5

@@ -1,0 +1,44 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260801,
+  "cluster_unit": "patienthealthsystemstayid",
+  "cohort": {
+    "cluster_size_distribution": {
+      "1": 1607
+    },
+    "discordant_outcomes_within_hospital_stay": 0,
+    "encounter_all_survival_accuracy_baseline": 0.8574984443061605,
+    "encounter_mortality_outcomes": {
+      "0": 1378,
+      "1": 229
+    },
+    "encounter_mortality_prevalence": 0.14250155569383946,
+    "extra_icu_encounters_in_repeated_stays": 0,
+    "hospital_stay_all_survival_accuracy_baseline": 0.8574984443061605,
+    "hospital_stay_mortality_outcomes": {
+      "0": 1378,
+      "1": 229
+    },
+    "hospital_stay_mortality_prevalence": 0.14250155569383946,
+    "icu_encounters": 1607,
+    "max_icu_encounters_per_hospital_stay": 1,
+    "repeated_hospital_stays": 0,
+    "unique_hospital_stays": 1607
+  },
+  "figures": {
+    "calibration": "outputs/ICU-2012/predictive_evaluation/figures/calibration_curves.svg",
+    "precision_recall": "outputs/ICU-2012/predictive_evaluation/figures/precision_recall_curves.svg",
+    "risk_drift": "outputs/ICU-2012/predictive_evaluation/figures/adaptive_risk_drift.svg",
+    "roc": "outputs/ICU-2012/predictive_evaluation/figures/roc_curves.svg"
+  },
+  "primary_threshold": 0.5,
+  "risk_drift": {
+    "decreased_count": 242,
+    "increased_count": 486,
+    "mean_delta": 0.053873677660236464,
+    "median_delta": 0.0,
+    "unchanged_count": 879
+  },
+  "score_language": "LLM outputs are treated as risk scores, not calibrated mortality probabilities.",
+  "threshold_optimized_findings_role": "exploratory"
+}

@@ -1,0 +1,6 @@
+value,count
+binary_prediction_corrected,855
+validation_failed,269
+invalid_model_output_fallback,269
+unsupported_claim,49
+all_abstained,1

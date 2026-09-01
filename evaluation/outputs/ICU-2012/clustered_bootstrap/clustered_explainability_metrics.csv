@@ -1,0 +1,3 @@
+architecture,counterevidence_acknowledgement_rate,counterevidence_per_explanation,explanation_validation_failure_rate,prediction_explanation_contradiction_rate,specialist_evidence_coverage,supporting_evidence_per_explanation,uncertainty_disclosure_rate,unsupported_claim_flag_rate,valid_evidence_citation_rate
+adaptive_final,67.26820161792159,2.0180460485376477,0.0,0.0,37.959309303531306,5.881767268201618,100.0,1.057871810827629,100.0
+fixed_voting,74.73553204729309,2.0808960796515246,0.0,0.06222775357809583,34.978529703435015,5.331673926571251,100.0,0.37336652146857496,99.98321020819341

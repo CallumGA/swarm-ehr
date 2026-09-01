@@ -1,0 +1,24 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260801,
+  "cluster_unit": "patienthealthsystemstayid",
+  "cohort": {
+    "cluster_size_distribution": {
+      "1": 1607
+    },
+    "discordant_outcomes_within_hospital_stay": 0,
+    "encounter_mortality_outcomes": {
+      "0": 1378,
+      "1": 229
+    },
+    "extra_icu_encounters_in_repeated_stays": 0,
+    "hospital_stay_mortality_outcomes": {
+      "0": 1378,
+      "1": 229
+    },
+    "icu_encounters": 1607,
+    "max_icu_encounters_per_hospital_stay": 1,
+    "repeated_hospital_stays": 0,
+    "unique_hospital_stays": 1607
+  }
+}

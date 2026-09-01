@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this repository and the associated manuscript when using the
+  software or saved results.
+title: Swarm EHR
+type: software
+authors:
+  - family-names: Anderson
+    given-names: Callum
+    orcid: https://orcid.org/0009-0005-7858-1575
+repository-code: https://github.com/CallumGA/swarm-ehr
+url: https://github.com/CallumGA/swarm-ehr
+abstract: >-
+  Research code and saved artifacts for a two-dataset evaluation of adaptive
+  revision, explanation indicators, auditability, predictive context, and
+  computational burden in LLM swarms for ICU mortality-risk assessment.
+keywords:
+  - large language models
+  - multi-agent systems
+  - explainable artificial intelligence
+  - intensive care
+  - mortality risk
+  - health informatics

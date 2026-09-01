@@ -1,0 +1,3 @@
+abstention_rate,architecture,audit_warning_rate,evidence_validation_failure_rate,fully_reconstructable_final_decision_rate,invalid_output_fallback_rate,revision_trace_rate,unsupported_claim_warning_rate
+42.12818917237088,adaptive_final,62.7255756067206,0.0,100.0,8.338518979464842,84.31860609831985,19.041692594897324
+38.518979464841316,fixed_voting,51.89794648413192,0.0,100.0,5.040448039825762,0.0,3.609209707529558

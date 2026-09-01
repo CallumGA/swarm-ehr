@@ -1,0 +1,34 @@
+{
+  "audit_record_count": 1607,
+  "audit_records_path": "data/processed/ehr_records_audit.jsonl",
+  "compact_record_count": 1607,
+  "compact_records_path": "data/processed/ehr_records_compact.jsonl",
+  "labels_path": "data/processed/mortality_labels.csv",
+  "mortality_count": 141,
+  "output_dir": "data/processed",
+  "raw_dir": "data/physionet.org/files/eicu-crd-demo/2.0.1",
+  "require_full_window": true,
+  "tables": {
+    "admissionDx_events": 4743,
+    "cohort": 1607,
+    "diagnosis_events": 9464,
+    "infusiondrug_events": 9380,
+    "lab_events": 74686,
+    "medication_events": 17886,
+    "pastHistory_events": 6567,
+    "patient": 2520,
+    "treatment_events": 14784
+  },
+  "validation": {
+    "audit_bytes": 46741393,
+    "compact_bytes": 6202212,
+    "compact_smaller_than_audit": true,
+    "duplicates_collapsed": true,
+    "no_events_after_window": true,
+    "no_outcome_or_forbidden_identifier_fields": true,
+    "record_count": 1607,
+    "unique_patientunitstayid_count": 1607,
+    "valid_json_serialization": true
+  },
+  "window_minutes": 1440
+}

@@ -1,0 +1,37 @@
+bootstrap_replicates,bootstrap_seed,ci_95_lower,ci_95_upper,cluster_unit,comparison,comparison_label,difference,metric,metric_label,threshold,threshold_role
+10000,20260801,-0.04879502902244906,0.018162619869204883,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,-0.0147894866935816,auroc,AUROC,0.5,primary
+10000,20260801,-0.03368919126246932,0.04566463159020594,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.0059974729638963276,auprc,AUPRC,0.5,primary
+10000,20260801,0.037433163503422524,0.053916864887990044,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.04561087429993782,brier_score,Brier score,0.5,primary
+10000,20260801,0.19487012987012986,0.3287671232876712,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.2620087336244541,sensitivity,Sensitivity,0.5,primary
+10000,20260801,-0.22547584187408487,-0.1759456944060605,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,-0.2002902757619739,specificity,Specificity,0.5,primary
+10000,20260801,-0.07390279644297736,0.00535790016842631,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,-0.033780687397708675,ppv,PPV,0.5,primary
+10000,20260801,0.005900386773064129,0.032320788942928405,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.01895871775389857,npv,NPV,0.5,primary
+10000,20260801,-0.004592991160884304,0.06632655578096439,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.030859228931240046,balanced_accuracy,Balanced accuracy,0.5,primary
+10000,20260801,-0.04205989675706438,0.07337080210637502,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.016034294705787322,mcc,MCC,0.5,primary
+10000,20260801,-0.007749305509798498,0.08526898029660243,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.03809523809523807,f1,F1,0.5,primary
+10000,20260801,-0.1586807716241444,-0.11014312383322966,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,-0.13441194772868692,accuracy,Accuracy,0.5,primary
+10000,20260801,0.18606098319850656,0.23273179838207841,patienthealthsystemstayid,adaptive_final_minus_fixed_voting,Adaptive final - fixed voting,0.20908525202240197,prediction_prevalence,Prediction prevalence,0.5,primary
+10000,20260801,-0.01170275998635697,0.03536299907219416,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.011878806700426625,auroc,AUROC,0.5,primary
+10000,20260801,-0.02888288886487385,0.04819217447683247,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.00874498137173954,auprc,AUPRC,0.5,primary
+10000,20260801,0.034715709396390765,0.04900333696328562,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.04183200062227757,brier_score,Brier score,0.5,primary
+10000,20260801,0.20164609053497945,0.3145565201554153,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.25764192139737985,sensitivity,Sensitivity,0.5,primary
+10000,20260801,-0.2109900210084034,-0.16919712366611536,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,-0.19013062409288817,specificity,Specificity,0.5,primary
+10000,20260801,-0.059172406556864406,0.008904251278436057,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,-0.024815170156329364,ppv,PPV,0.5,primary
+10000,20260801,0.008372646078888605,0.031187028330606454,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.019593179094510194,npv,NPV,0.5,primary
+10000,20260801,0.0034121278556072925,0.06402932942792705,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.033755648652245784,balanced_accuracy,Balanced accuracy,0.5,primary
+10000,20260801,-0.024715404324590934,0.07201401470789852,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.023920078756402258,mcc,MCC,0.5,primary
+10000,20260801,0.002210457414242416,0.08183705934425468,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.04181117533718687,f1,F1,0.5,primary
+10000,20260801,-0.1474797759800871,-0.10516490354698194,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,-0.12632233976353446,accuracy,Accuracy,0.5,primary
+10000,20260801,0.17983820784069698,0.21966397013067826,patienthealthsystemstayid,adaptive_final_minus_adaptive_initial,Adaptive final - adaptive initial,0.1997510889856876,prediction_prevalence,Prediction prevalence,0.5,primary
+10000,20260801,-0.051801534668126724,-0.0020149800355401828,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.026668293394008225,auroc,AUROC,0.5,primary
+10000,20260801,-0.024244132772793234,0.018512237284218514,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.0027475084078432133,auprc,AUPRC,0.5,primary
+10000,20260801,-6.825995644048277e-06,0.007771474019912867,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,0.0037788736776602494,brier_score,Brier score,0.5,primary
+10000,20260801,-0.03669724770642199,0.04641350210970463,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,0.004366812227074246,sensitivity,Sensitivity,0.5,primary
+10000,20260801,-0.026735555934587058,0.005813953488372103,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.010159651669085723,specificity,Specificity,0.5,primary
+10000,20260801,-0.0412038308913309,0.022501354456160774,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.008965517241379312,ppv,PPV,0.5,primary
+10000,20260801,-0.007237244119970395,0.005967629418631317,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.0006344613406116251,npv,NPV,0.5,primary
+10000,20260801,-0.024961917492853078,0.01932908999789293,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.0028964197210057385,balanced_accuracy,Balanced accuracy,0.5,primary
+10000,20260801,-0.048892140638674884,0.03282098230242374,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.007885784050614936,mcc,MCC,0.5,primary
+10000,20260801,-0.03775547265595825,0.03055046214713859,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.003715937241948797,f1,F1,0.5,primary
+10000,20260801,-0.023024268823895522,0.0068450528935904975,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,-0.008089607965152457,accuracy,Accuracy,0.5,primary
+10000,20260801,-0.0056004978220286225,0.02489110143123832,patienthealthsystemstayid,adaptive_initial_minus_fixed_voting,Adaptive initial - fixed voting,0.00933416303671436,prediction_prevalence,Prediction prevalence,0.5,primary

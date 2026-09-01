@@ -1,0 +1,6 @@
+value,count
+binary_prediction_corrected,760
+validation_failed,398
+unsupported_claim,387
+invalid_model_output_fallback,135
+out_of_domain_evidence,3

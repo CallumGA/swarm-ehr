@@ -1,0 +1,6 @@
+{
+  "calibration": "outputs/ICU-2012/predictive_evaluation/figures/calibration_curves.svg",
+  "precision_recall": "outputs/ICU-2012/predictive_evaluation/figures/precision_recall_curves.svg",
+  "risk_drift": "outputs/ICU-2012/predictive_evaluation/figures/adaptive_risk_drift.svg",
+  "roc": "outputs/ICU-2012/predictive_evaluation/figures/roc_curves.svg"
+}

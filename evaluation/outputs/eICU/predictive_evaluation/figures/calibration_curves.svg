@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="640" viewBox="0 0 920 640" role="img">
+<rect width="920" height="640" fill="white" />
+<text x="460.0" y="28" text-anchor="middle" font-size="20" font-weight="700">Calibration-style comparison of risk scores</text>
+<line x1="78" y1="568" x2="732" y2="568" stroke="#111827" />
+<line x1="78" y1="54" x2="78" y2="568" stroke="#111827" />
+<text x="405.0" y="622" text-anchor="middle" font-size="15">Mean LLM risk score</text>
+<text transform="translate(22,311.0) rotate(-90)" text-anchor="middle" font-size="15">Observed mortality</text>
+<line x1="78.0" y1="568.0" x2="78.0" y2="573.0" stroke="#111827" />
+<text x="78.0" y="591.0" text-anchor="middle" font-size="12">0.0</text>
+<line x1="73.0" y1="568.0" x2="78.0" y2="568.0" stroke="#111827" />
+<text x="68.0" y="572.0" text-anchor="end" font-size="12">0.0</text>
+<line x1="78" y1="568.0" x2="732" y2="568.0" stroke="#e5e7eb" />
+<line x1="208.8" y1="568.0" x2="208.8" y2="573.0" stroke="#111827" />
+<text x="208.8" y="591.0" text-anchor="middle" font-size="12">0.2</text>
+<line x1="73.0" y1="465.2" x2="78.0" y2="465.2" stroke="#111827" />
+<text x="68.0" y="469.2" text-anchor="end" font-size="12">0.2</text>
+<line x1="78" y1="465.2" x2="732" y2="465.2" stroke="#e5e7eb" />
+<line x1="339.6" y1="568.0" x2="339.6" y2="573.0" stroke="#111827" />
+<text x="339.6" y="591.0" text-anchor="middle" font-size="12">0.4</text>
+<line x1="73.0" y1="362.4" x2="78.0" y2="362.4" stroke="#111827" />
+<text x="68.0" y="366.4" text-anchor="end" font-size="12">0.4</text>
+<line x1="78" y1="362.4" x2="732" y2="362.4" stroke="#e5e7eb" />
+<line x1="470.4" y1="568.0" x2="470.4" y2="573.0" stroke="#111827" />
+<text x="470.4" y="591.0" text-anchor="middle" font-size="12">0.6</text>
+<line x1="73.0" y1="259.6" x2="78.0" y2="259.6" stroke="#111827" />
+<text x="68.0" y="263.6" text-anchor="end" font-size="12">0.6</text>
+<line x1="78" y1="259.6" x2="732" y2="259.6" stroke="#e5e7eb" />
+<line x1="601.2" y1="568.0" x2="601.2" y2="573.0" stroke="#111827" />
+<text x="601.2" y="591.0" text-anchor="middle" font-size="12">0.8</text>
+<line x1="73.0" y1="156.8" x2="78.0" y2="156.8" stroke="#111827" />
+<text x="68.0" y="160.8" text-anchor="end" font-size="12">0.8</text>
+<line x1="78" y1="156.8" x2="732" y2="156.8" stroke="#e5e7eb" />
+<line x1="732.0" y1="568.0" x2="732.0" y2="573.0" stroke="#111827" />
+<text x="732.0" y="591.0" text-anchor="middle" font-size="12">1.0</text>
+<line x1="73.0" y1="54.0" x2="78.0" y2="54.0" stroke="#111827" />
+<text x="68.0" y="58.0" text-anchor="end" font-size="12">1.0</text>
+<line x1="78" y1="54.0" x2="732" y2="54.0" stroke="#e5e7eb" />
+<line x1="78" y1="568" x2="732" y2="54" stroke="#9ca3af" stroke-dasharray="6 6" />
+<polyline points="173.81,550.48 242.57,559.21 299.80,546.05 370.70,523.67 432.67,485.03 497.22,452.06 549.74,418.08" fill="none" stroke="#266dd3" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="173.81" cy="550.48" r="4.3" fill="#266dd3" />
+<circle cx="242.57" cy="559.21" r="4.3" fill="#266dd3" />
+<circle cx="299.80" cy="546.05" r="4.3" fill="#266dd3" />
+<circle cx="370.70" cy="523.67" r="4.3" fill="#266dd3" />
+<circle cx="432.67" cy="485.03" r="4.3" fill="#266dd3" />
+<circle cx="497.22" cy="452.06" r="4.3" fill="#266dd3" />
+<circle cx="549.74" cy="418.08" r="4.3" fill="#266dd3" />
+<line x1="755" y1="92" x2="790" y2="92" stroke="#266dd3" stroke-width="3" />
+<text x="800" y="97" font-size="14">Adaptive initial</text>
+<polyline points="174.71,547.02 240.69,561.60 299.60,548.53 367.39,542.46 445.02,517.61 502.51,501.07 557.19,470.88 615.78,499.47" fill="none" stroke="#c2410c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="174.71" cy="547.02" r="4.3" fill="#c2410c" />
+<circle cx="240.69" cy="561.60" r="4.3" fill="#c2410c" />
+<circle cx="299.60" cy="548.53" r="4.3" fill="#c2410c" />
+<circle cx="367.39" cy="542.46" r="4.3" fill="#c2410c" />
+<circle cx="445.02" cy="517.61" r="4.3" fill="#c2410c" />
+<circle cx="502.51" cy="501.07" r="4.3" fill="#c2410c" />
+<circle cx="557.19" cy="470.88" r="4.3" fill="#c2410c" />
+<circle cx="615.78" cy="499.47" r="4.3" fill="#c2410c" />
+<line x1="755" y1="120" x2="790" y2="120" stroke="#c2410c" stroke-width="3" />
+<text x="800" y="125" font-size="14">Adaptive final</text>
+<polyline points="175.29,556.32 242.21,552.50 300.01,548.92 369.97,526.70 433.56,492.35 497.41,439.50 547.31,482.33" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="175.29" cy="556.32" r="4.3" fill="#15803d" />
+<circle cx="242.21" cy="552.50" r="4.3" fill="#15803d" />
+<circle cx="300.01" cy="548.92" r="4.3" fill="#15803d" />
+<circle cx="369.97" cy="526.70" r="4.3" fill="#15803d" />
+<circle cx="433.56" cy="492.35" r="4.3" fill="#15803d" />
+<circle cx="497.41" cy="439.50" r="4.3" fill="#15803d" />
+<circle cx="547.31" cy="482.33" r="4.3" fill="#15803d" />
+<line x1="755" y1="148" x2="790" y2="148" stroke="#15803d" stroke-width="3" />
+<text x="800" y="153" font-size="14">Fixed voting</text>
+<text x="78" y="48" font-size="12" fill="#4b5563">Note: LLM outputs are treated as risk scores, not calibrated mortality probabilities.</text>
+</svg>

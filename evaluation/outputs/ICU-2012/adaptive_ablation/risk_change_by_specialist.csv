@@ -1,0 +1,5 @@
+agent,decreased_count,increased_count,increased_rate,mean_delta,median_delta,n,unchanged_count
+admission_demographics,213,402,0.25015556938394523,0.0826571250777847,0.0,1607,992
+history_diagnoses,0,0,0.0,0.0,0.0,1607,1607
+laboratory,105,415,0.2582451773490977,0.025208462974486624,0.0,1607,1087
+medications_treatments,0,0,0.0,0.0,0.0,1607,1607
